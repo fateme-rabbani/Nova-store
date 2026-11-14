@@ -47,6 +47,7 @@
     "search": "Search products..."
   },
   "Cart": {
+    "loading": "Loading cart...",
     "title": "Shopping cart",
     "clear": "Clear cart",
     "empty": "Your cart is empty.",

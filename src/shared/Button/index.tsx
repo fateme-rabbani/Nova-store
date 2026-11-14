@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Container, Icon } from "./styles";
 
 interface ButtonProps {
+  title?: string;
   children: ReactNode;
   leftIcon?: ReactNode;
   rightIcon?: ReactNode;
