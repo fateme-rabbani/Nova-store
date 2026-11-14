@@ -8,7 +8,6 @@ interface ProductFilters {
   category: ProductCategory;
   sort: ProductSort;
   page: number;
-  locale: string;
 }
 
 export function selectProducts(products: Product[], filters: ProductFilters) {

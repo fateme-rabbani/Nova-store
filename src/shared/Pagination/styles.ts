@@ -8,7 +8,8 @@ export const Container = styled.nav`
   flex-wrap: wrap;
   gap: 8px;
   width: 100%;
-  justify-content: flex-end;
+  justify-content: center;
+  margin-top: 32px;
   direction: var(--content-direction);
 `;
 
