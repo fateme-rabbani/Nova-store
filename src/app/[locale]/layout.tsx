@@ -6,6 +6,8 @@ import { notFound } from "next/navigation";
 import { routing } from "@/utils/routing";
 import StyledComponentsRegistry from "@/shared/StyledComponentsRegistry";
 import AppThemeProvider from "@/context/ThemeContext";
+import Header from "@/shared/Header";
+import Footer from "@/shared/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -47,7 +49,11 @@ export default async function RootLayout({ children, params }: Props) {
       <body>
         <StyledComponentsRegistry>
           <NextIntlClientProvider>
-            <AppThemeProvider>{children}</AppThemeProvider>
+            <AppThemeProvider>
+              <Header />
+              {children}
+              <Footer />
+            </AppThemeProvider>
           </NextIntlClientProvider>
         </StyledComponentsRegistry>
       </body>
