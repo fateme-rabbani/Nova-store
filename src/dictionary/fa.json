@@ -1,5 +1,76 @@
 {
-  "Home": {
-    "title": "فروشگاه نوا"
+  "HeroSlider": {
+    "title": "فروشگاه آنلاین نووا",
+    "description": "تجربه خرید متفاوت و مطمئن",
+    "viewProducts": "مشاهده محصولات",
+    "slide": "اسلاید {number}"
+  },
+  "Products": {
+    "addToCart": "افزودن به سبد خرید",
+    "product": "محصول",
+    "sortLabel": "مرتب‌سازی",
+    "previous": "صفحه قبل",
+    "next": "صفحه بعد",
+    "currency": "تومان",
+    "sort": {
+      "default": "پیش‌فرض",
+      "priceAscending": "قیمت: کم به زیاد",
+      "priceDescending": "قیمت: زیاد به کم"
+    },
+    "title": "محصولات",
+    "loading": "در حال دریافت محصولات...",
+    "empty": "محصولی یافت نشد.",
+    "retry": "تلاش مجدد",
+    "categories": {
+      "all": "همه دسته‌بندی‌ها",
+      "accessories": "لوازم جانبی",
+      "electronics": "کالای دیجیتال",
+      "jewelery": "زیورآلات",
+      "men's clothing": "پوشاک مردانه",
+      "women's clothing": "پوشاک زنانه"
+    },
+    "errors": {
+      "requestCanceled": "درخواست لغو شد.",
+      "unexpectedError": "خطای غیرمنتظره‌ای رخ داد.",
+      "requestTimeout": "زمان دریافت اطلاعات تمام شد. دوباره تلاش کنید.",
+      "networkError": "اتصال برقرار نشد. اینترنت خود را بررسی کنید.",
+      "unauthorized": "اجازه انجام این درخواست را ندارید.",
+      "serverError": "سرور در دسترس نیست. دوباره تلاش کنید.",
+      "requestFailed": "دریافت محصولات ناموفق بود. دوباره تلاش کنید."
+    }
+  },
+  "Header": {
+    "menu": "منو",
+    "cart": "سبد خرید",
+    "language": "تغییر زبان",
+    "logo": "لوگو",
+    "search": "جستجوی محصولات..."
+  },
+  "Cart": {
+    "title": "سبد خرید",
+    "clear": "خالی کردن سبد",
+    "empty": "سبد خرید شما خالی است.",
+    "continueShopping": "ادامه خرید",
+    "unitPrice": "قیمت واحد",
+    "subtotal": "مبلغ ردیف",
+    "summary": "خلاصه سبد خرید",
+    "count": "تعداد محصولات",
+    "total": "مبلغ کل",
+    "increase": "افزایش تعداد",
+    "decrease": "کاهش تعداد",
+    "remove": "حذف محصول"
+  },
+  "Footer": {
+    "logo": "فروشگاه نووا",
+    "description": "فروشگاهی برای همه",
+    "links": "لینک‌های مفید",
+    "home": "خانه",
+    "products": "محصولات",
+    "help": "راهنمای خرید",
+    "securePayment": "پرداخت امن",
+    "returns": "بازگشت کالا",
+    "faq": "سوالات متداول",
+    "about": "درباره ما",
+    "copyright": "تمام حقوق برای فروشگاه نووا محفوظ است."
   }
 }

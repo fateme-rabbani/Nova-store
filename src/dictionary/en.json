@@ -1,5 +1,76 @@
 {
-  "Home": {
-    "title": "NOVA Store"
+  "HeroSlider": {
+    "title": "NOVA Online Store",
+    "description": "A different shopping experience you can trust",
+    "viewProducts": "View products",
+    "slide": "Slide {number}"
+  },
+  "Products": {
+    "addToCart": "Add to cart",
+    "product": "product",
+    "sortLabel": "Sort by",
+    "previous": "Previous page",
+    "next": "Next page",
+    "currency": "Dollar",
+    "sort": {
+      "default": "Default",
+      "priceAscending": "Price: low to high",
+      "priceDescending": "Price: high to low"
+    },
+    "title": "Products",
+    "loading": "Loading products...",
+    "empty": "No products found.",
+    "retry": "Try again",
+    "categories": {
+      "all": "All categories",
+      "accessories": "Accessories",
+      "electronics": "Electronics",
+      "jewelery": "Jewelry",
+      "men's clothing": "Men's clothing",
+      "women's clothing": "Women's clothing"
+    },
+    "errors": {
+      "requestCanceled": "The request was canceled.",
+      "unexpectedError": "An unexpected error occurred.",
+      "requestTimeout": "The request timed out. Please try again.",
+      "networkError": "Could not connect. Check your internet connection.",
+      "unauthorized": "You are not authorized to make this request.",
+      "serverError": "The server is unavailable. Please try again.",
+      "requestFailed": "Could not load products. Please try again."
+    }
+  },
+  "Header": {
+    "menu": "Menu",
+    "cart": "Shopping cart",
+    "language": "Change language",
+    "logo": "NOVA Store",
+    "search": "Search products..."
+  },
+  "Cart": {
+    "title": "Shopping cart",
+    "clear": "Clear cart",
+    "empty": "Your cart is empty.",
+    "continueShopping": "Continue shopping",
+    "unitPrice": "Unit price",
+    "subtotal": "Subtotal",
+    "summary": "Cart summary",
+    "count": "Items",
+    "total": "Total",
+    "increase": "Increase quantity",
+    "decrease": "Decrease quantity",
+    "remove": "Remove item"
+  },
+  "Footer": {
+    "logo": "NOVA Store",
+    "description": "A store for everyone",
+    "links": "Useful links",
+    "home": "Home",
+    "products": "Products",
+    "help": "Shopping guide",
+    "securePayment": "Secure payment",
+    "returns": "Returns",
+    "faq": "Frequently asked questions",
+    "about": "About us",
+    "copyright": "All rights reserved for NOVA."
   }
 }
