@@ -1,11 +1,32 @@
-import { useTranslations } from "next-intl";
+import { Suspense } from "react";
+import { getTranslations } from "next-intl/server";
+import Slider from "@/shared/Slider";
+import Products from "@/components/Products";
+import { Container, Message } from "@/components/Products/styles";
+import desktopBanner from "@/assets/Images/Headdesk.png";
+import mobileBanner from "@/assets/Images/Headphones.png";
 
-export default function Home() {
-  const t = useTranslations("Home");
+const image = {
+  desktop: desktopBanner,
+  mobile: mobileBanner,
+};
+
+export default async function Home() {
+  const t = await getTranslations("Products");
 
   return (
     <main>
-      <h1>{t("title")}</h1>
+      <Slider images={[image, image, image]} />
+
+      <Suspense
+        fallback={
+          <Container>
+            <Message role="status">{t("loading")}</Message>
+          </Container>
+        }
+      >
+        <Products />
+      </Suspense>
     </main>
   );
 }
