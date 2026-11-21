@@ -1,12 +1,9 @@
 "use client";
 
-import { useTransition, type ReactNode } from "react";
-import { useRouter } from "next/navigation";
+import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { LayoutGrid, Laptop, Gem, Watch } from "lucide-react";
-import type { getApiErrorKey } from "@/api/getApiErrorKey";
 import type { Product } from "@/types/product";
-import Button from "@/shared/Button";
 import { useCatalogStore } from "@/storage/catalog";
 import { ProductCategory, ProductSort } from "@/types/enums/product";
 import { selectProducts } from "@/utils/products";
@@ -31,28 +28,19 @@ const categories = [
 
 interface Props {
   products: Product[];
-  error: ReturnType<typeof getApiErrorKey> | null;
   cards: { id: number; content: ReactNode }[];
 }
 
-export default function ProductList({ products, error, cards }: Props) {
+export default function ProductList({ products, cards }: Props) {
   const t = useTranslations("Products");
   const { search, category, sort, page, setCategory, setSort, setPage } =
     useCatalogStore();
-  const router = useRouter();
-  const [loading, startTransition] = useTransition();
   const result = selectProducts(products, {
     search,
     category,
     sort,
     page,
   });
-
-  function retry() {
-    startTransition(() => {
-      router.refresh();
-    });
-  }
 
   return (
     <Container>
@@ -87,14 +75,7 @@ export default function ProductList({ products, error, cards }: Props) {
           />
         </SortControl>
       </Toolbar>
-      {loading ? (
-        <Message role="status">{t("loading")}</Message>
-      ) : error ? (
-        <Message role="alert">
-          <p>{t(`errors.${error}`)}</p>
-          <Button onClick={retry}>{t("retry")}</Button>
-        </Message>
-      ) : result.items.length === 0 ? (
+      {result.items.length === 0 ? (
         <Message>{t("empty")}</Message>
       ) : (
         <Grid>
@@ -103,7 +84,7 @@ export default function ProductList({ products, error, cards }: Props) {
           )}
         </Grid>
       )}
-      {!loading && !error && (
+      {result.items.length > 0 && (
         <Pagination
           currentPage={result.page}
           totalPages={result.totalPages}
