@@ -3,15 +3,23 @@
 import { createGlobalStyle } from "styled-components";
 
 const GlobalStyles = createGlobalStyle`
-  html {
-    color-scheme: ${({ theme }) => theme.mode};
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
   }
 
   body {
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background-color: ${({ theme }) => theme.colors.background};
     color: ${({ theme }) => theme.colors.text};
+    > main {
+      flex: 1;
+    }
   }
+
 
   button,
   input,
