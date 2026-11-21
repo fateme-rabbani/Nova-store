@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Star } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import Link from "next/link";
 import type { Product } from "@/types/product";
 import {
   Card,
@@ -17,16 +18,20 @@ import AddToCartButton from "./AddToCartButton";
 export default function ProductCard({ product }: { product: Product }) {
   const t = useTranslations("Products");
 
+  const locale = useLocale();
+
   return (
     <Card>
-      <Picture>
-        <Image
-          src={product.image}
-          alt={product.title}
-          fill
-          sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, 33vw"
-        />
-      </Picture>
+      <Link href={`/${locale}/products/${product.id}`}>
+        <Picture>
+          <Image
+            src={product.image}
+            alt={product.title}
+            fill
+            sizes="(max-width: 599px) 100vw, (max-width: 1023px) 50vw, 33vw"
+          />
+        </Picture>
+      </Link>
       <Details>
         <Category>{t(`categories.${product.category}`)}</Category>
         <Title dir="auto">{product.title}</Title>
