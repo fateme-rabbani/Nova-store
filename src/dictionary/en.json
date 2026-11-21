@@ -20,7 +20,6 @@
     "title": "Products",
     "loading": "Loading products...",
     "empty": "No products found.",
-    "retry": "Try again",
     "categories": {
       "all": "All categories",
       "accessories": "Accessories",
@@ -29,15 +28,7 @@
       "men's clothing": "Men's clothing",
       "women's clothing": "Women's clothing"
     },
-    "errors": {
-      "requestCanceled": "The request was canceled.",
-      "unexpectedError": "An unexpected error occurred.",
-      "requestTimeout": "The request timed out. Please try again.",
-      "networkError": "Could not connect. Check your internet connection.",
-      "unauthorized": "You are not authorized to make this request.",
-      "serverError": "The server is unavailable. Please try again.",
-      "requestFailed": "Could not load products. Please try again."
-    }
+    "back": "Back to products"
   },
   "Header": {
     "menu": "Menu",
@@ -73,5 +64,9 @@
     "faq": "Frequently asked questions",
     "about": "About us",
     "copyright": "All rights reserved for NOVA."
+  },
+  "Metadata": {
+    "title": "NOVA Store",
+    "description": "Explore NOVA products, compare prices and manage your shopping cart."
   }
 }
