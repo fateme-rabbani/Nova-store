@@ -4,7 +4,7 @@ import styled from "styled-components";
 
 export const Container = styled.footer`
   margin-top: 30px;
-  background: ${({ theme }) => theme.colors.primary950};
+  background: ${({ theme }) => theme.colors.primary900};
   color: ${({ theme }) => theme.colors.primary100};
 `;
 
