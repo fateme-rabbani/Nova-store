@@ -1,4 +1,16 @@
 {
+  "Captcha": {
+    "wrong": "Incorrect security code.",
+    "required": "Enter the security code.",
+    "expired": "Code expired. Refresh the image.",
+    "refresh": "Refresh image",
+    "loading": "Loading…",
+    "failed": "Image failed to load.",
+    "image": "Security code image",
+    "label": "Security code",
+    "placeholder": "Enter the code shown",
+    "valid": "Code matches."
+  },
   "HeroSlider": {
     "title": "NOVA Online Store",
     "description": "A different shopping experience you can trust",

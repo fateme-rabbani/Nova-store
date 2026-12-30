@@ -1,0 +1,58 @@
+{
+  "Button": {
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "viewCart": "View cart",
+    "submit": "Place order"
+  },
+  "Input": {
+    "firstName": "First name",
+    "nameHint": "Enter your first name",
+    "sampleName": "Sara",
+    "required": "First name is required.",
+    "password": "Password",
+    "showPassword": "Show password",
+    "phone": "Phone number",
+    "phoneHint": "+1 202 555 0100",
+    "quantity": "Quantity",
+    "email": "Email"
+  },
+  "NumberRange": {
+    "from": "From",
+    "to": "To",
+    "orderError": "To must be greater than or equal to From."
+  },
+  "SearchBox": {
+    "headphones": "Headphones",
+    "longText": "Wireless over-ear headphones with noise cancellation and dual-device pairing",
+    "query": "Mouse"
+  },
+  "Dropdown": {
+    "placeholder": "Select an option",
+    "error": "Please select a sort order.",
+    "empty": "No options available",
+    "required": "Sort by (required)"
+  },
+  "Pagination": {
+    "hidden": "Pagination appears only when there is more than one page."
+  },
+  "Table": {
+    "headphones": "Wireless headphones",
+    "mouse": "Wireless mouse",
+    "keyboard": "Mechanical keyboard",
+    "longName": "Wireless over-ear headphones with active noise cancellation, dual-device pairing and a protective travel case",
+    "model": "{name} — Model {number}",
+    "unsave": "Unsave",
+    "save": "Save",
+    "stock": "Stock",
+    "price": "Price (tomans)",
+    "status": "Status",
+    "inStock": "In stock",
+    "outOfStock": "Out of stock",
+    "actions": "Actions",
+    "title": "Products"
+  },
+  "Toolbar": {
+    "language": "English (LTR)"
+  }
+}
